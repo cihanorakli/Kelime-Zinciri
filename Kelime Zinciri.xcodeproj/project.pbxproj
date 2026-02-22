@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		DCA2752C2F4B36A9009A46F1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DCA275162F4B36A8009A46F1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DCA2751D2F4B36A8009A46F1;
+			remoteInfo = "Kelime Zinciri";
+		};
+		DCA275362F4B36A9009A46F1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DCA275162F4B36A8009A46F1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DCA2751D2F4B36A8009A46F1;
+			remoteInfo = "Kelime Zinciri";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DCA2751E2F4B36A8009A46F1 /* Kelime Zinciri.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Kelime Zinciri.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCA2752B2F4B36A9009A46F1 /* Kelime ZinciriTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Kelime ZinciriTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCA275352F4B36A9009A46F1 /* Kelime ZinciriUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Kelime ZinciriUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DCA275202F4B36A8009A46F1 /* Kelime Zinciri */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Kelime Zinciri";
+			sourceTree = "<group>";
+		};
+		DCA2752E2F4B36A9009A46F1 /* Kelime ZinciriTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Kelime ZinciriTests";
+			sourceTree = "<group>";
+		};
+		DCA275382F4B36A9009A46F1 /* Kelime ZinciriUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Kelime ZinciriUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DCA2751B2F4B36A8009A46F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCA275282F4B36A9009A46F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCA275322F4B36A9009A46F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DCA275152F4B36A8009A46F1 = {
+			isa = PBXGroup;
+			children = (
+				DCA275202F4B36A8009A46F1 /* Kelime Zinciri */,
+				DCA2752E2F4B36A9009A46F1 /* Kelime ZinciriTests */,
+				DCA275382F4B36A9009A46F1 /* Kelime ZinciriUITests */,
+				DCA2751F2F4B36A8009A46F1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DCA2751F2F4B36A8009A46F1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DCA2751E2F4B36A8009A46F1 /* Kelime Zinciri.app */,
+				DCA2752B2F4B36A9009A46F1 /* Kelime ZinciriTests.xctest */,
+				DCA275352F4B36A9009A46F1 /* Kelime ZinciriUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DCA2751D2F4B36A8009A46F1 /* Kelime Zinciri */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCA2753F2F4B36A9009A46F1 /* Build configuration list for PBXNativeTarget "Kelime Zinciri" */;
+			buildPhases = (
+				DCA2751A2F4B36A8009A46F1 /* Sources */,
+				DCA2751B2F4B36A8009A46F1 /* Frameworks */,
+				DCA2751C2F4B36A8009A46F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DCA275202F4B36A8009A46F1 /* Kelime Zinciri */,
+			);
+			name = "Kelime Zinciri";
+			packageProductDependencies = (
+			);
+			productName = "Kelime Zinciri";
+			productReference = DCA2751E2F4B36A8009A46F1 /* Kelime Zinciri.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DCA2752A2F4B36A9009A46F1 /* Kelime ZinciriTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCA275422F4B36A9009A46F1 /* Build configuration list for PBXNativeTarget "Kelime ZinciriTests" */;
+			buildPhases = (
+				DCA275272F4B36A9009A46F1 /* Sources */,
+				DCA275282F4B36A9009A46F1 /* Frameworks */,
+				DCA275292F4B36A9009A46F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCA2752D2F4B36A9009A46F1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DCA2752E2F4B36A9009A46F1 /* Kelime ZinciriTests */,
+			);
+			name = "Kelime ZinciriTests";
+			packageProductDependencies = (
+			);
+			productName = "Kelime ZinciriTests";
+			productReference = DCA2752B2F4B36A9009A46F1 /* Kelime ZinciriTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DCA275342F4B36A9009A46F1 /* Kelime ZinciriUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCA275452F4B36A9009A46F1 /* Build configuration list for PBXNativeTarget "Kelime ZinciriUITests" */;
+			buildPhases = (
+				DCA275312F4B36A9009A46F1 /* Sources */,
+				DCA275322F4B36A9009A46F1 /* Frameworks */,
+				DCA275332F4B36A9009A46F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCA275372F4B36A9009A46F1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DCA275382F4B36A9009A46F1 /* Kelime ZinciriUITests */,
+			);
+			name = "Kelime ZinciriUITests";
+			packageProductDependencies = (
+			);
+			productName = "Kelime ZinciriUITests";
+			productReference = DCA275352F4B36A9009A46F1 /* Kelime ZinciriUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DCA275162F4B36A8009A46F1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					DCA2751D2F4B36A8009A46F1 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					DCA2752A2F4B36A9009A46F1 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = DCA2751D2F4B36A8009A46F1;
+					};
+					DCA275342F4B36A9009A46F1 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = DCA2751D2F4B36A8009A46F1;
+					};
+				};
+			};
+			buildConfigurationList = DCA275192F4B36A8009A46F1 /* Build configuration list for PBXProject "Kelime Zinciri" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DCA275152F4B36A8009A46F1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DCA2751F2F4B36A8009A46F1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DCA2751D2F4B36A8009A46F1 /* Kelime Zinciri */,
+				DCA2752A2F4B36A9009A46F1 /* Kelime ZinciriTests */,
+				DCA275342F4B36A9009A46F1 /* Kelime ZinciriUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DCA2751C2F4B36A8009A46F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCA275292F4B36A9009A46F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCA275332F4B36A9009A46F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DCA2751A2F4B36A8009A46F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCA275272F4B36A9009A46F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCA275312F4B36A9009A46F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DCA2752D2F4B36A9009A46F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DCA2751D2F4B36A8009A46F1 /* Kelime Zinciri */;
+			targetProxy = DCA2752C2F4B36A9009A46F1 /* PBXContainerItemProxy */;
+		};
+		DCA275372F4B36A9009A46F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DCA2751D2F4B36A8009A46F1 /* Kelime Zinciri */;
+			targetProxy = DCA275362F4B36A9009A46F1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DCA2753D2F4B36A9009A46F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DCA2753E2F4B36A9009A46F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DCA275402F4B36A9009A46F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cihanorakli.Kelime-Zinciri";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DCA275412F4B36A9009A46F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cihanorakli.Kelime-Zinciri";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DCA275432F4B36A9009A46F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cihanorakli.Kelime-ZinciriTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kelime Zinciri.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Kelime Zinciri";
+			};
+			name = Debug;
+		};
+		DCA275442F4B36A9009A46F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cihanorakli.Kelime-ZinciriTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kelime Zinciri.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Kelime Zinciri";
+			};
+			name = Release;
+		};
+		DCA275462F4B36A9009A46F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cihanorakli.Kelime-ZinciriUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Kelime Zinciri";
+			};
+			name = Debug;
+		};
+		DCA275472F4B36A9009A46F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cihanorakli.Kelime-ZinciriUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Kelime Zinciri";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DCA275192F4B36A8009A46F1 /* Build configuration list for PBXProject "Kelime Zinciri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCA2753D2F4B36A9009A46F1 /* Debug */,
+				DCA2753E2F4B36A9009A46F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCA2753F2F4B36A9009A46F1 /* Build configuration list for PBXNativeTarget "Kelime Zinciri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCA275402F4B36A9009A46F1 /* Debug */,
+				DCA275412F4B36A9009A46F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCA275422F4B36A9009A46F1 /* Build configuration list for PBXNativeTarget "Kelime ZinciriTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCA275432F4B36A9009A46F1 /* Debug */,
+				DCA275442F4B36A9009A46F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DCA275452F4B36A9009A46F1 /* Build configuration list for PBXNativeTarget "Kelime ZinciriUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCA275462F4B36A9009A46F1 /* Debug */,
+				DCA275472F4B36A9009A46F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DCA275162F4B36A8009A46F1 /* Project object */;
+}
